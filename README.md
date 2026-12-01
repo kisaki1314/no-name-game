@@ -37,11 +37,15 @@ git lfs pull         # 拉取 LFS 二进制资产
 
 `Content/` 主要模块：
 
-- `ThirdPerson/` — 第三人称模板关卡与游戏模式（`Lvl_ThirdPerson`）
+- `FirstPerson/` — **当前默认模板**：第一人称角色（`BP_FirstPersonCharacter`）、游戏模式（`BP_FirstPersonGameMode`）、默认关卡 `Lvl_FirstPerson`
+- `ThirdPerson/` — 第三人称模板关卡与游戏模式（`Lvl_ThirdPerson`），保留但不再是默认
 - `Characters/` — 角色骨骼、网格、动画（Mannequins）
 - `LevelPrototyping/` — 关卡原型资产
 - `Input/` — 输入相关资产
 - `myfile/`、`Collections/`、`Developers/` — 工程自建/本地内容
+
+> 工程默认（`Config/DefaultEngine.ini`）：启动/默认地图 = `Lvl_FirstPerson`，全局 GameMode = `BP_FirstPersonGameMode`。
+> 想切回第三人称：把这两项改回 `ThirdPerson` 对应资产即可（或给单个关卡设 GameMode Override）。
 
 ## 关于二进制资产
 
