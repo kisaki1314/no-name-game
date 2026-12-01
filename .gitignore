@@ -1,0 +1,56 @@
+# ============================================================
+# Unreal Engine 工程 .gitignore
+# 只保留「工程本体」：Config/ Content/ *.uproject
+# 所有可再生成的缓存/编译产物一律忽略
+# ============================================================
+
+# --- UE 编译与缓存（必须忽略，体积大且每机不同） ---
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.opensdf
+
+# --- IDE / 工程文件 ---
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.ncb
+*.aps
+
+# --- Xcode / macOS ---
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+
+# --- Linux / 打包 ---
+StagedBuilds/
+*.tar.gz
+
+# --- 本机个人设置（不要进仓库，会互相覆盖） ---
+Config/WindowsEditor/*
+Config/*/EditorPerProjectUserSettings.ini
+Config/*/*PerProjectUserSettings.ini
+Config/Windows/EditorPerProjectUserSettings.ini
+
+# --- Python / 工具脚本缓存 ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- 临时文件 ---
+*.tmp
+*.log
+*.bak
+Thumbs.db
+desktop.ini
