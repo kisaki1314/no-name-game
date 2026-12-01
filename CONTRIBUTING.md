@@ -5,7 +5,7 @@
 - 引擎版本：**Unreal Engine 5.8**（`.uproject` 里 `EngineAssociation` 固定为 5.8，版本不一致请先切版本）
 - 仓库：<https://github.com/kisaki1314/no-name-game>
 - 工程文件仍叫 `poiuytrewq.uproject`（仓库改过名，工程名没改，不影响使用）
-- 默认分支：`main`（协作约定：不直接 push，一律开 PR；管理员可在 Settings → Branches 开启强制保护）
+- 默认分支：`main`（**已开启分支保护**：任何人包括管理员都不能直接 push，一律走 PR）
 
 ---
 
@@ -37,7 +37,7 @@ git lfs pull
 
 ## 2. 每条改动都走分支 + PR
 
-`main` 是主分支，**协作约定：不要直接 push 到 `main`**，一律开 PR 合并（若管理员已开启分支保护，直接 push 会被服务器拒绝）。
+`main` 已开启分支保护，**直接 push 会被服务器拒绝**，必须开 PR 合并。
 
 ```bash
 git switch main
@@ -130,7 +130,7 @@ chore: 调整 xxx         # 配置、依赖、杂项
 
 ## 7. 不要做的事
 
-- ❌ 直接往 `main` push（请开 PR）
+- ❌ 直接往 `main` push（会被服务器拒绝，请开 PR）
 - ❌ `git push --force` 到 `main` 或别人的分支
 - ❌ 用 `git lfs unlock --force` 抢别人锁着的文件
 - ❌ 在 UE 编辑器开着的时候切分支 / 拉取（先关掉编辑器，避免资产被写坏）
