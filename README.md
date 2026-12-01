@@ -5,6 +5,8 @@ Unreal Engine 5.8 工程。
 > 仓库内二进制资产（`.uasset` / `.umap` / 贴图 / 音频 / 压缩包等）使用 **Git LFS** 管理。
 > 克隆前请先安装 Git LFS：<https://git-lfs.com> ，然后执行 `git lfs install`。
 
+> **多人协作请先读 [CONTRIBUTING.md](CONTRIBUTING.md)** —— Git LFS 前置、分支与 PR 流程、二进制资产加锁规则都在里面。
+
 ## 环境要求
 
 - Unreal Engine **5.8**（工程通过 `EngineAssociation` 绑定 5.8）
