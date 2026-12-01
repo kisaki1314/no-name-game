@@ -3,7 +3,8 @@
 本文档面向所有拿到这个 UE 工程写权限的同学。**请先读完第 1 节再动手**，否则很容易把别人的资产搞坏。
 
 - 引擎版本：**Unreal Engine 5.8**（`.uproject` 里 `EngineAssociation` 固定为 5.8，版本不一致请先切版本）
-- 仓库：<https://github.com/kisaki1314/poiuytrewq>
+- 仓库：<https://github.com/kisaki1314/no-name-game>
+- 工程文件仍叫 `poiuytrewq.uproject`（仓库改过名，工程名没改，不影响使用）
 - 默认分支：`main`（受保护，不能直接 push）
 
 ---
@@ -19,8 +20,8 @@
 git lfs install          # 全局执行一次即可
 
 # ② 克隆
-git clone https://github.com/kisaki1314/poiuytrewq.git
-cd poiuytrewq
+git clone https://github.com/kisaki1314/no-name-game.git
+cd no-name-game
 
 # ③ 确认资产真的下载下来了（应输出 240）
 git lfs ls-files | wc -l

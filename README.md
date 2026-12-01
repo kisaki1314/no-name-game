@@ -15,8 +15,8 @@ Unreal Engine 5.8 工程。
 ## 开始使用
 
 ```bash
-git clone <repo-url>
-cd poiuytrewq
+git clone https://github.com/kisaki1314/no-name-game.git
+cd no-name-game
 git lfs install      # 每个用户只需一次（全局）
 git lfs pull         # 拉取 LFS 二进制资产
 ```
